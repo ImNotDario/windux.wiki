@@ -107,4 +107,24 @@ size - size UDim2
 items - list of items  (array string)
 OnSelectedIndexChanged - gets called with args (indexOfSelection) function called when selection changed
 
-more coming soon
+# Image  
+image view  
+  
+## Properties  
+pos - position of image UDim2  
+size - size of image UDim2  
+image - image id String  
+bgcolor - background color Color3  
+bgtrans - background transparency Double  
+
+# ImageBtn
+same as Image but has child BtnHandler which can use to get click events like MouseButton1Up  
+  
+## Properties  
+pos - position of image UDim2  
+size - size of image UDim2  
+image - image id String  
+bgcolor - background color Color3  
+bgtrans - background transparency Double  
+  
+more coming soon  
