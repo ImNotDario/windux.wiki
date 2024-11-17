@@ -127,4 +127,13 @@ image - image id String
 bgcolor - background color Color3  
 bgtrans - background transparency Double  
   
+# Canvas  
+Creates a flat canvas to let you create art  
+  
+## Properties  
+pos - position of canvas UDim2  
+size - size of canvas UDim2  
+color - color of canvas Color3  
+transparency - transparency of canvas Double  
+
 more coming soon  
