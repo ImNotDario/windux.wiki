@@ -2,7 +2,9 @@ to create a window, use `windux:CreateWindow()`
 
 # how to create a window  
  
-## `windux:CreateWindow(string titlestr, UDim2 pos, int[] size (x, y), string iconimg)`  
+```lua
+windux:CreateWindow(string titlestr, UDim2 pos, int[] size (x, y), string iconimg)
+``` 
 
 titlestr - window title  
 pos - where window spawns at  
