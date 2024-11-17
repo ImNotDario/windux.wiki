@@ -1,11 +1,11 @@
-to create a window, use `windux:CreateWindow()`
+to create a window, use `windux:CreateWindow()`  
 
-# how to create a window
+# how to create a window  
  
-## `windux:CreateWindow(string titlestr, UDim2 pos, int[] size (x, y), string iconimg)`
+## `windux:CreateWindow(string titlestr, UDim2 pos, int[] size (x, y), string iconimg)`  
 
-titlestr - window title
-pos - where window spawns at
-size - array of the size {x, y}
-iconimg - image id string
+titlestr - window title  
+pos - where window spawns at  
+size - array of the size {x, y}  
+iconimg - image id string  
 
