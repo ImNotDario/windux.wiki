@@ -87,7 +87,7 @@ To get value, use toggle.Checked.Value
 ## Properties  
 xw - Width X double  
 text - Checkbox Label string  
-pos - position UDim2 - not working rn, fixning  
+pos - position UDim2
   
 # ComponentList 
 just a box that can be used as a parent for commponents, uses UIListLayout  
